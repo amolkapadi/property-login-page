@@ -1,0 +1,31 @@
+========================================
+YOUTUBE UPLOAD DETAILS
+========================================
+
+TITLE:
+Property Dealing Login Page with Full Background Image | HTML CSS Modern UI Tutorial
+
+----------------------------------------
+TAGS:
+property login page html css, real estate login page, html css background image login, modern login ui, property dealing website, real estate website design, html css project, responsive login card, web design tutorial, frontend beginner project, login page with background image, coding for beginners, html css tutorial 2026
+
+----------------------------------------
+DESCRIPTION:
+Create a stunning Property Dealing Login Page with a full-screen background image and a centered login card using HTML and CSS.
+
+✅ What you will build:
+- Full background property image layout
+- Glass-style login card in the center
+- Modern real estate themed UI
+- Fully responsive design for mobile devices
+
+⏱️ Great 10-15 minute coding tutorial for your web design journey.
+
+📁 Project Name: 2PropertyLoginPage
+🛠️ Tech Used: HTML, CSS
+
+👉 Subscribe for more beautiful UI projects every week!
+
+#HTML #CSS #RealEstate #LoginPage #UIDesign #WebDevelopment
+
+========================================
